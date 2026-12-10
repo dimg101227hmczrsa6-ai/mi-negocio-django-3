@@ -200,3 +200,14 @@ form p { margin-bottom: 0.75rem; }
     padding: 0.75rem 1rem;
     margin-bottom: 1.25rem;
 }
+@media print {
+  /* Ocultar elementos que no se imprimen */
+  .site-header, .site-footer, .actions, .btn, nav {
+    display: none !important;
+  }
+
+
+  /* Tabla legible en impresión */
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #000; padding: 0.4rem; }
+}
