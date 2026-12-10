@@ -200,6 +200,7 @@ form p { margin-bottom: 0.75rem; }
     padding: 0.75rem 1rem;
     margin-bottom: 1.25rem;
 }
+.print-only { display: none; }
 @media print {
   /* Ocultar elementos que no se imprimen */
   .site-header, .site-footer, .actions, .btn, nav {
